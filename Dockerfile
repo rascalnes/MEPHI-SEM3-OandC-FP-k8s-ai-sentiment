@@ -9,7 +9,7 @@ RUN mvn -q -B clean package -DskipTests
 # ---------- Stage 2: custom JRE via jlink ----------
 FROM eclipse-temurin:21-jdk-alpine AS jre-build
 RUN jlink \
-    --add-modules java.base,java.logging,java.xml,java.naming,java.desktop,java.management,java.security.jgss,java.instrument,jdk.unsupported \
+    --add-modules java.base,java.logging,java.xml,java.naming,java.desktop,java.management,java.security.jgss,java.instrument,jdk.unsupported,jdk.management \
     --strip-debug \
     --no-man-pages \
     --no-header-files \
