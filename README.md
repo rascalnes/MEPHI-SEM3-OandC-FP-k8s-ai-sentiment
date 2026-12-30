@@ -542,7 +542,7 @@ Connections → Data sources → Prometheus → Save & Test: `Successfully queri
 
 ### Собственный дашборд «Sentiment API — JVM & HTTP»
 
-Создан дашборд с шестью панелями:
+Создан дашборд с пятью панелями:
 
 - Heap Memory — `sum by (area) (jvm_memory_used_bytes{application="sentiment-api"})`;
 - HTTP Requests Rate — `sum(rate(http_server_requests_seconds_count{application="sentiment-api"}[1m]))`;
